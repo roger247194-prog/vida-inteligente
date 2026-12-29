@@ -46,7 +46,43 @@
         <article><span class="feature-icon">↗</span><h3>Veja sua evolução</h3><p>Valorize a consistência e celebre cada conquista ao longo do caminho.</p></article>
       </div>
     </section>
-    <section class="start" id="comecar"><div><span class="eyebrow">ESTAMOS COMEÇANDO</span><h2>Seu próximo passo pode ser simples.</h2><p>Esta é a primeira versão do nosso projeto. Novas ferramentas serão construídas a partir das necessidades de quem vai usar.</p></div><a class="primary-btn" href="mailto:ola@vidainteligente.app?subject=Quero%20conhecer%20o%20Vida%20Inteligente">Tenho interesse <span>→</span></a></section>
+    <section class="start" id="comecar"><div><span class="eyebrow">COMECE POR VOCÊ</span><h2>Seu próximo passo pode ser simples.</h2><p>Responda a duas perguntas rápidas para começarmos a desenhar uma jornada que respeite sua rotina.</p></div><button class="primary-btn" id="open-onboarding" type="button">Começar minha jornada <span>→</span></button></section>
+    <section class="onboarding hidden" id="onboarding" aria-labelledby="onboarding-title">
+      <div class="onboarding-shell">
+        <button class="close-onboarding" id="close-onboarding" type="button" aria-label="Fechar cadastro">×</button>
+        <div class="step-label">SUA JORNADA · PRIMEIRO PASSO</div>
+        <div class="step-track"><span></span></div>
+        <div id="onboarding-form-wrap">
+          <h2 id="onboarding-title">Antes de começar, queremos conhecer você.</h2>
+          <p class="form-intro">Esta primeira experiência é destinada a pessoas adultas. Não precisamos do seu peso para começar.</p>
+          <form id="welcome-form">
+            <fieldset>
+              <legend>Você tem 18 anos ou mais?</legend>
+              <label class="choice"><input type="radio" name="adult" value="yes" required><span>Sim, tenho 18 anos ou mais</span></label>
+              <label class="choice"><input type="radio" name="adult" value="no"><span>Não, tenho menos de 18 anos</span></label>
+            </fieldset>
+            <fieldset>
+              <legend>Qual é seu principal objetivo neste momento?</legend>
+              <label class="choice"><input type="radio" name="goal" value="Emagrecer de forma saudável" required><span>Emagrecer de forma saudável</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Melhorar minha alimentação"><span>Melhorar minha alimentação</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Ter mais disposição"><span>Ter mais disposição</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Criar uma rotina saudável"><span>Criar uma rotina saudável</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Acompanhar minha evolução"><span>Acompanhar minha evolução</span></label>
+            </fieldset>
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button class="primary-btn form-submit" type="submit">Continuar <span>→</span></button>
+          </form>
+          <p class="privacy-note">Protótipo inicial: suas respostas não são enviadas nem salvas. Estamos testando a experiência.</p>
+        </div>
+        <div class="completion hidden" id="completion" aria-live="polite">
+          <div class="completion-mark">✓</div>
+          <span class="eyebrow">PRIMEIRO PASSO CONCLUÍDO</span>
+          <h2 id="completion-title">Vamos construir isso com calma.</h2>
+          <p id="completion-copy">Obrigado por conhecer o Vida Inteligente. Estamos preparando as próximas etapas da sua jornada.</p>
+          <button class="primary-btn" id="finish-onboarding" type="button">Voltar ao início <span>↗</span></button>
+        </div>
+      </div>
+    </section>
   </main>
   <footer><a class="brand" href="#"><span class="brand-mark">v.</span> vida<span>inteligente</span></a><p>Informação e apoio para hábitos saudáveis. Não substitui orientação de profissionais de saúde.</p><small>© 2026 Vida Inteligente. Projeto em desenvolvimento.</small></footer>
   <script src="script.js"></script>
