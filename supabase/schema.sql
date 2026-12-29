@@ -20,7 +20,7 @@ create table if not exists public.profiles (
 create table if not exists public.daily_logs (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,
-  log_date date not null default (timezone('utc', now())::date),
+  log_date date not null, -- o aplicativo envia a data local do usuário
   water_glasses integer not null default 0 check (water_glasses between 0 and 30),
   habit_meal boolean not null default false,
   habit_move boolean not null default false,
