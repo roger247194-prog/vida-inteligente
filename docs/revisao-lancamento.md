@@ -1,32 +1,38 @@
 # Revisão de lançamento — Vida Inteligente
 
-## O que está disponível nesta versão
-- Página inicial e onboarding demonstrativo para adultos.
-- Painel de hábitos com histórico semanal armazenado localmente no navegador.
-- Gerador de plano educativo com preferências de movimento e alimentação.
-- Demonstrações visuais de alguns exercícios, com créditos às fontes.
-- Identidade visual futurista e layout responsivo.
-- Manifesto PWA, ícone e service worker para instalação/uso básico offline após a primeira visita.
+## Modelo confirmado
+O produto será mantido sem cadastro, login, contas ou banco de dados. O painel guarda seus registros apenas no armazenamento local do navegador/dispositivo. Não há sincronização ou recuperação de histórico entre aparelhos.
 
-## Limites importantes
-Esta entrega é uma versão demonstrativa / MVP de frontend, não um serviço comercial pronto.
-- Não há cadastro/login real, sincronização entre dispositivos ou recuperação de conta.
-- O painel salva dados apenas no navegador e dispositivo atuais.
-- O gerador de planos usa conteúdo pré-definido; não existe IA conectada.
-- Não há pagamentos, assinatura, área administrativa ou suporte ao cliente.
+## O que existe nesta versão
+- Página inicial e onboarding demonstrativo destinado a adultos.
+- Painel de hábitos com histórico semanal local.
+- Perfil simples salvo localmente no navegador.
+- Gerador educativo de sugestões semanais de movimento e ideias de refeições.
+- Demonstrações visuais de alguns exercícios, com créditos às fontes.
+- Identidade visual responsiva.
+- Manifesto PWA, ícone e service worker para instalação e uso offline básico após a primeira visita.
+
+## Limites atuais
+- Não há cadastro, login, sincronização, backup automático ou recuperação de dados.
+- Limpar os dados do navegador, usar outro navegador ou trocar de dispositivo pode apagar ou não mostrar o histórico.
+- O gerador usa conteúdo pré-definido; não existe IA conectada.
+- Não há pagamentos, assinatura ou área administrativa.
 - As imagens de exercícios dependem de sites externos e podem não carregar offline.
 - O domínio personalizado ainda precisa ser registrado e configurado pelo proprietário.
 
-## Antes de convidar usuários publicamente
-1. Criar e configurar o projeto Supabase e executar `supabase/schema.sql`.
-2. Implementar autenticação, recuperação de senha, exclusão/exportação e sincronização.
-3. Implementar backend seguro para qualquer integração de IA; nunca expor chaves secretas no frontend.
-4. Testar RLS com pelo menos duas contas e tentar acesso cruzado.
-5. Criar política de privacidade, termos, consentimentos e fluxo LGPD.
-6. Revisar conteúdo de saúde com profissionais qualificados e testar acessibilidade.
-7. Validar imagens/licenças e garantir alternativas para imagens indisponíveis.
-8. Executar testes reais em Android, iOS e navegadores desktop.
-9. Confirmar monitoramento, backups, limites de uso e custos antes de cobrar.
+## Checklist antes de divulgar
+1. Testar todos os fluxos do início, painel e gerador em desktop e celular.
+2. Testar instalação PWA, atualização de versão e funcionamento offline após a primeira visita.
+3. Verificar armazenamento local, comportamento quando o navegador bloqueia armazenamento e ação de reiniciar o dia.
+4. Considerar uma função de exportar/importar backup local, explicando que o arquivo fica sob controle da pessoa.
+5. Revisar acessibilidade, contraste, navegação por teclado e leitores de tela.
+6. Revisar conteúdo de saúde com profissionais qualificados e manter avisos claros.
+7. Verificar fontes, direitos e alternativas para imagens que não carregarem.
+8. Publicar uma política de privacidade simples e coerente com o funcionamento local.
+9. Confirmar o domínio próprio antes de configurar DNS e endereço personalizado.
 
-## Como instalar a demonstração
-Abra o site em um navegador compatível e use a opção do navegador “Instalar aplicativo” ou “Adicionar à tela inicial”. O modo offline básico só funciona depois que os arquivos do app forem carregados pela primeira vez. O GitHub Pages publica arquivos estáticos e não substitui um backend.
+## Como instalar
+Abra o site em um navegador compatível e use a opção “Instalar aplicativo” ou “Adicionar à tela inicial”. O modo offline básico só funciona depois que os arquivos do app forem carregados pela primeira vez.
+
+## Regra de produto
+Não adicionar autenticação, banco de dados ou sincronização por padrão. Qualquer mudança futura nessa decisão precisa ser discutida explicitamente antes de alterar a arquitetura.
