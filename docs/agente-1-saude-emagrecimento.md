@@ -111,3 +111,8 @@ Proteja a privacidade: solicite o mínimo de dados, explique sua finalidade e nu
 ## 12. Próximas decisões
 
 Antes de transformar esta especificação em funcionalidades, validar o público inicial, o tipo de acompanhamento e quais dados realmente precisam ser armazenados. A implementação técnica deverá incluir consentimento, controles de acesso, segurança e conformidade com a LGPD.
+
+
+## 13. Decisão confirmada para o MVP
+
+O responsável pelo projeto confirmou que a primeira versão será direcionada exclusivamente a pessoas com 18 anos ou mais. O fluxo de entrada deverá verificar essa condição antes de iniciar qualquer acompanhamento. Se a pessoa informar que é menor de 18 anos, não deverá receber plano de emagrecimento ou metas de perda de peso geradas pela IA.
