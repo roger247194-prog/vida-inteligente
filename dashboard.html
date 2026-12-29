@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7f2">
+  <meta name="description" content="Seu espaço de acompanhamento de hábitos saudáveis.">
+  <title>Meu painel — Vida Inteligente</title>
+  <link rel="stylesheet" href="styles.css?v=20261228-3">
+  <link rel="stylesheet" href="dashboard.css?v=20261228-1">
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">v.</span> vida<span>inteligente</span></a>
+    <a class="nav-link" href="index.html">Página inicial</a>
+    <span class="panel-tag">MEU ESPAÇO</span>
+  </header>
+  <main class="dashboard-main">
+    <section class="welcome-row">
+      <div><span class="eyebrow">UM DIA DE CADA VEZ</span><h1>Seu painel de evolução.</h1><p>Pequenas escolhas também contam. Escolha um passo possível para hoje.</p></div>
+      <div class="date-chip" id="today-label">Seu dia</div>
+    </section>
+    <section class="dashboard-grid">
+      <article class="dash-card progress-overview">
+        <div class="card-heading"><div><span class="eyebrow">VISÃO DO DIA</span><h2>Seu progresso</h2></div><span class="soft-icon">✦</span></div>
+        <div class="progress-number"><strong id="progress-count">0</strong><span>de 3 hábitos concluídos</span></div>
+        <div class="dash-progress"><span id="progress-fill"></span></div>
+        <p id="progress-message" class="muted">Todo começo vale. Marque um hábito quando concluir.</p>
+      </article>
+      <article class="dash-card water-card">
+        <div class="card-heading"><div><span class="eyebrow">HIDRATAÇÃO</span><h2>Uma pausa para água</h2></div><span class="soft-icon water-soft">◒</span></div>
+        <div class="water-count"><strong id="water-count">0</strong><span>copos registrados</span></div>
+        <div class="water-actions"><button type="button" class="water-btn" id="add-water">+ Registrar um copo</button><button type="button" class="text-btn" id="remove-water">Desfazer</button></div>
+        <p class="muted small">Use como registro pessoal; sua necessidade de água varia conforme a pessoa e o dia.</p>
+      </article>
+      <article class="dash-card habits-card">
+        <div class="card-heading"><div><span class="eyebrow">SEUS PEQUENOS PASSOS</span><h2>Hábitos de hoje</h2></div><span class="soft-icon">✓</span></div>
+        <div class="habit-list">
+          <label class="dash-habit"><input type="checkbox" data-habit="meal"><span class="habit-symbol meal-symbol">⌁</span><span><b>Fazer uma refeição com atenção</b><small>Sem pressa e respeitando sua fome.</small></span></label>
+          <label class="dash-habit"><input type="checkbox" data-habit="move"><span class="habit-symbol move-symbol">↗</span><span><b>Encontrar um momento para se mover</b><small>Uma caminhada ou alongamento, se for adequado.</small></span></label>
+          <label class="dash-habit"><input type="checkbox" data-habit="rest"><span class="habit-symbol rest-symbol">☾</span><span><b>Reservar um momento de descanso</b><small>Uma pausa também faz parte do cuidado.</small></span></label>
+        </div>
+      </article>
+      <article class="dash-card reflection-card">
+        <div class="card-heading"><div><span class="eyebrow">CHECK-IN LEVE</span><h2>Como você está hoje?</h2></div><span class="soft-icon">♡</span></div>
+        <p class="muted">Escolha a opção que melhor representa seu momento. Não existe resposta certa.</p>
+        <div class="mood-options" role="group" aria-label="Como você está hoje?">
+          <button type="button" data-mood="Bem" aria-pressed="false">😊<span>Bem</span></button>
+          <button type="button" data-mood="Mais ou menos" aria-pressed="false">😐<span>Assim assim</span></button>
+          <button type="button" data-mood="Cansado" aria-pressed="false">😮‍💨<span>Cansado</span></button>
+        </div>
+        <p id="mood-feedback" class="mood-feedback" aria-live="polite">Seu bem-estar importa tanto quanto qualquer meta.</p>
+      </article>
+      <article class="dash-card note-card">
+        <div class="card-heading"><div><span class="eyebrow">SEU REGISTRO</span><h2>Uma pequena vitória</h2></div><span class="soft-icon">✎</span></div>
+        <label for="daily-note" class="note-label">Quer registrar algo positivo do seu dia?</label>
+        <textarea id="daily-note" rows="3" maxlength="240" placeholder="Ex.: fiz uma pausa para almoçar com calma..."></textarea>
+        <div class="note-footer"><span id="note-status">Salvo somente neste navegador.</span><span id="note-length">0/240</span></div>
+      </article>
+    </section>
+    <p class="prototype-notice"><strong>Protótipo:</strong> este painel é uma demonstração. Os registros ficam apenas neste navegador e neste dispositivo. Ainda não há conta, sincronização ou inteligência artificial conectada. Não use este protótipo para guardar informações médicas ou sensíveis.</p>
+    <div class="back-row"><a href="index.html">← Voltar à página inicial</a><button type="button" id="reset-day" class="text-btn">Reiniciar demonstração</button></div>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">v.</span> vida<span>inteligente</span></a><p>Informação e apoio para hábitos saudáveis. Não substitui orientação de profissionais de saúde.</p><small>© 2026 Vida Inteligente. Projeto em desenvolvimento.</small></footer>
+  <script src="dashboard.js?v=20261228-1"></script>
+</body>
+</html>
