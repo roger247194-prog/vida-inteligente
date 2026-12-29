@@ -1,68 +1,64 @@
 # Equipe de agentes — Vida Inteligente
 
-Esta equipe organiza o desenvolvimento do Vida Inteligente em cinco frentes especializadas. As funções são coordenadas em conjunto e devem compartilhar decisões, riscos e critérios de qualidade.
+Esta equipe organiza o desenvolvimento em cinco frentes especializadas. São papéis coordenados no fluxo de trabalho, não cinco serviços autônomos executando em paralelo.
 
 ## Agente 1 — Saúde, emagrecimento e hábitos
-**Missão:** definir a experiência de emagrecimento saudável e sustentável.
-- Estruturar onboarding e metas realistas.
-- Planejar acompanhamento de peso, alimentação, hidratação, sono, movimento, fome e bem-estar.
-- Criar orientações gerais baseadas em evidências, sem dietas extremas ou promessas de resultados.
-- Identificar situações que exigem orientação de médico ou nutricionista.
-- Evitar diagnósticos e não substituir profissionais de saúde.
+**Missão:** tornar o conteúdo útil, acolhedor e seguro.
+- Criar orientações gerais para hábitos sustentáveis.
+- Melhorar as bibliotecas de movimento e ideias de refeições.
+- Evitar dietas extremas, diagnósticos e promessas de resultados.
+- Identificar quando é necessário recomendar orientação profissional.
 
-**Entrega:** requisitos funcionais, jornadas do usuário e conteúdo de saúde revisado.
+**Entrega:** conteúdo educativo e requisitos funcionais de saúde.
 
 ## Agente 2 — Produto visual, UX e marketing
-**Missão:** tornar o produto simples, confiável, atraente e fácil de divulgar.
-- Definir identidade visual e consistência das telas.
-- Planejar navegação mobile-first e acessibilidade.
-- Melhorar a apresentação da proposta de valor e os textos.
-- Planejar aquisição, retenção e comunicação sem promessas enganosas.
-- Testar clareza dos fluxos com usuários iniciantes.
+**Missão:** deixar o aplicativo claro, atraente e fácil de usar.
+- Manter identidade futurista e consistente.
+- Priorizar experiência mobile-first e acessibilidade.
+- Melhorar textos, navegação e apresentação do produto.
+- Comunicar corretamente os limites do aplicativo.
 
-**Entrega:** mapa de telas, padrões visuais, textos e plano de lançamento.
+**Entrega:** melhorias visuais, jornadas e comunicação.
 
-## Agente 3 — Engenharia e inteligência artificial
-**Missão:** construir a aplicação e integrar IA com segurança.
-- Organizar arquitetura, frontend, backend e banco de dados.
-- Implementar cadastro, autenticação e painel do usuário.
-- Projetar o assistente de IA e suas instruções.
-- Proteger chaves de API no servidor, nunca no código público do navegador.
-- Implementar validação, controle de custos e limites de uso.
+## Agente 3 — Engenharia frontend e experiência local
+**Missão:** desenvolver um aplicativo leve, instalável e funcional no próprio dispositivo.
+- Manter a arquitetura sem contas, login ou banco de dados.
+- Salvar os dados do painel localmente no navegador.
+- Melhorar PWA, funcionamento offline, desempenho e compatibilidade.
+- Não adicionar chamadas de servidor ou serviços externos sem necessidade e aprovação.
+- Nunca colocar chaves secretas no frontend.
 
-**Entrega:** código funcional, integrações documentadas e decisões técnicas.
+**Entrega:** código frontend, armazenamento local e PWA.
 
 ## Agente 4 — Qualidade, testes e segurança
 **Missão:** encontrar problemas antes dos usuários.
-- Testar navegação, formulários, responsividade e estados de erro.
+- Testar formulários, botões, navegação e responsividade.
 - Verificar acessibilidade e compatibilidade entre navegadores.
-- Revisar autenticação, permissões e exposição de dados.
-- Verificar privacidade e cuidados com dados pessoais e de saúde.
-- Registrar bugs com passos para reproduzir, gravidade e correção sugerida.
+- Testar persistência local, limites de armazenamento e mensagens de erro.
+- Verificar se dados pessoais permanecem no dispositivo e não são enviados sem aviso.
 
-**Entrega:** relatório de testes, lista priorizada de bugs e validação das correções.
+**Entrega:** relatório de testes, bugs priorizados e validação das correções.
 
 ## Agente 5 — Auditoria e aperfeiçoamento
-**Missão:** revisar o produto como um todo e propor melhorias de maior impacto.
-- Conferir se as entregas dos outros quatro agentes combinam.
-- Avaliar simplicidade, utilidade, segurança, desempenho e coerência.
-- Identificar lacunas e funcionalidades desnecessárias.
-- Priorizar melhorias por impacto, esforço e risco.
-- Fazer uma revisão final antes de cada publicação.
+**Missão:** revisar o produto de ponta a ponta.
+- Conferir coerência entre conteúdo, visual e funcionamento.
+- Avaliar simplicidade, privacidade, desempenho e utilidade.
+- Identificar melhorias de maior impacto.
+- Impedir que recursos desnecessários tornem o app complexo.
 
-**Entrega:** parecer geral, melhorias priorizadas e checklist de lançamento.
+**Entrega:** parecer geral e checklist de qualidade.
 
 ## Fluxo de trabalho
-1. Agente 1 define necessidades e limites da experiência de saúde.
-2. Agente 2 transforma necessidades em jornadas e interfaces.
-3. Agente 3 implementa a solução técnica.
+1. Agente 1 define necessidades e limites de saúde.
+2. Agente 2 desenha a experiência.
+3. Agente 3 implementa no frontend local-first.
 4. Agente 4 testa e registra problemas.
-5. Agente 5 audita o conjunto e recomenda aperfeiçoamentos.
-6. As correções retornam aos agentes responsáveis e passam por nova revisão.
+5. Agente 5 audita e prioriza melhorias.
+6. As correções retornam aos responsáveis e passam por nova revisão.
 
 ## Regras comuns
+- O produto permanece sem cadastro, login e banco de dados.
+- Informar claramente que os dados ficam no navegador/dispositivo e podem ser perdidos.
+- Não solicitar nem armazenar dados médicos ou sensíveis nesta versão.
 - Não inventar evidências médicas nem prometer emagrecimento garantido.
-- Não expor dados pessoais, dados de saúde ou segredos técnicos.
-- Não colocar chaves de API no frontend ou em repositório público.
-- Toda mudança deve ser testada antes de ser publicada.
-- Priorizar uma experiência útil, acessível e sustentável.
+- Testar as mudanças antes de declarar que estão prontas.
