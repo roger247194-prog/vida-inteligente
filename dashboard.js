@@ -2,6 +2,7 @@
   const storageKey = 'vida-inteligente-dashboard-demo-v2';
   const legacyKey = 'vida-inteligente-dashboard-demo-v1';
   const blank = () => ({ water: 0, habits: { meal: false, move: false, rest: false }, mood: '', note: '' });
+  const blankProfile = () => ({ name: '', goal: 'criar uma rotina saudável' });
   const dateKey = (date) => {
     const y = date.getFullYear();
     const m = String(date.getMonth() + 1).padStart(2, '0');
@@ -12,18 +13,20 @@
   const $ = (selector) => document.querySelector(selector);
   let history = {};
   let state = blank();
+  let profile = blankProfile();
 
-  // Migra os registros da primeira versão sem enviá-los para nenhum servidor.
+  // Carrega o histórico e o perfil local; nenhum dado é enviado a um servidor.
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
     if (saved && typeof saved === 'object') {
       history = saved.history && typeof saved.history === 'object' ? saved.history : {};
+      profile = { ...blankProfile(), ...(saved.profile || {}) };
       if (saved.today === today && saved.state) state = { ...blank(), ...saved.state, habits: { ...blank().habits, ...(saved.state.habits || {}) } };
     } else {
       const old = JSON.parse(localStorage.getItem(legacyKey) || 'null');
       if (old && typeof old === 'object') state = { ...blank(), ...old, habits: { ...blank().habits, ...(old.habits || {}) } };
     }
-  } catch (_) { history = {}; state = blank(); }
+  } catch (_) { history = {}; state = blank(); profile = blankProfile(); }
 
   const countHabits = (value) => Object.values(value.habits || {}).filter(Boolean).length;
   const trimHistory = () => {
@@ -38,8 +41,12 @@
   const save = () => {
     history[today] = { habits: { ...state.habits }, count: countHabits(state), water: state.water, mood: state.mood, note: state.note };
     trimHistory();
-    try { localStorage.setItem(storageKey, JSON.stringify({ today, state, history })); } catch (_) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({ today, state, history, profile }));
+      $('#note-status').textContent = 'Salvo somente neste navegador.';
+    } catch (_) {
       $('#note-status').textContent = 'Não foi possível salvar neste navegador.';
+      $('#profile-feedback').textContent = 'Não foi possível salvar o perfil neste navegador.';
     }
   };
   const renderWeek = () => {
@@ -69,9 +76,20 @@
     $('#mood-feedback').textContent = state.mood ? 'Check-in registrado: ' + state.mood + '. Obrigado por perceber como você está.' : 'Seu bem-estar importa tanto quanto qualquer meta.';
     $('#daily-note').value = state.note;
     $('#note-length').textContent = state.note.length + '/240';
+    $('#profile-name').value = profile.name;
+    $('#profile-goal').value = profile.goal;
+    $('#profile-feedback').textContent = profile.name ? 'Perfil de ' + profile.name + ' salvo neste navegador.' : 'Seu perfil fica salvo apenas neste navegador.';
     renderWeek();
   };
 
+  $('#profile-name').addEventListener('change', event => {
+    profile.name = event.target.value.trim().slice(0, 30);
+    save(); render();
+  });
+  $('#profile-goal').addEventListener('change', event => {
+    profile.goal = event.target.value;
+    save(); render();
+  });
   document.querySelectorAll('[data-habit]').forEach(input => input.addEventListener('change', () => {
     state.habits[input.dataset.habit] = input.checked; save(); render();
   }));
@@ -81,7 +99,6 @@
   $('#daily-note').addEventListener('input', event => {
     state.note = event.target.value.slice(0, 240); save();
     $('#note-length').textContent = state.note.length + '/240';
-    $('#note-status').textContent = 'Salvo somente neste navegador.';
   });
   $('#reset-day').addEventListener('click', () => {
     if (confirm('Quer limpar os registros de hoje nesta demonstração?')) {
