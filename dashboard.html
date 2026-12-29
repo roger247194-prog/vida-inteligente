@@ -7,7 +7,7 @@
   <meta name="description" content="Seu espaço de acompanhamento de hábitos saudáveis.">
   <title>Meu painel — Vida Inteligente</title>
   <link rel="stylesheet" href="styles.css?v=20261228-5">
-  <link rel="stylesheet" href="dashboard.css?v=20261228-4">
+  <link rel="stylesheet" href="dashboard.css?v=20261228-5">
 </head>
 <body class="dashboard-page">
   <header class="topbar">
@@ -21,6 +21,21 @@
       <div class="date-chip" id="today-label">Seu dia</div>
     </section>
     <section class="dashboard-grid">
+      <article class="dash-card profile-card">
+        <div class="card-heading"><div><span class="eyebrow">SEU PERFIL</span><h2>O que você quer desenvolver?</h2></div><span class="soft-icon">◎</span></div>
+        <p class="muted">Escolha um foco para orientar sua experiência. Você pode mudar quando quiser.</p>
+        <label class="profile-label" for="profile-name">Como gostaria de ser chamado? <span>(opcional)</span></label>
+        <input id="profile-name" class="profile-input" type="text" maxlength="30" autocomplete="nickname" placeholder="Seu nome ou apelido">
+        <label class="profile-label" for="profile-goal">Seu foco neste momento</label>
+        <select id="profile-goal" class="profile-input">
+          <option value="criar uma rotina saudável">Criar uma rotina saudável</option>
+          <option value="melhorar minha alimentação">Melhorar minha alimentação</option>
+          <option value="me movimentar mais">Me movimentar mais</option>
+          <option value="cuidar do meu bem-estar">Cuidar do meu bem-estar</option>
+          <option value="emagrecer com hábitos sustentáveis">Emagrecer com hábitos sustentáveis</option>
+        </select>
+        <p id="profile-feedback" class="profile-feedback" aria-live="polite">Seu perfil fica salvo apenas neste navegador.</p>
+      </article>
       <article class="dash-card progress-overview">
         <div class="card-heading"><div><span class="eyebrow">VISÃO DO DIA</span><h2>Seu progresso</h2></div><span class="soft-icon">✦</span></div>
         <div class="progress-number"><strong id="progress-count">0</strong><span>de 3 hábitos concluídos</span></div>
@@ -64,10 +79,10 @@
         <div class="note-footer"><span id="note-status">Salvo somente neste navegador.</span><span id="note-length">0/240</span></div>
       </article>
     </section>
-    <p class="prototype-notice"><strong>Protótipo:</strong> este painel é uma demonstração. Os registros ficam apenas neste navegador e neste dispositivo. Ainda não há conta, sincronização ou inteligência artificial conectada. Não use este protótipo para guardar informações médicas ou sensíveis.</p>
+    <p class="prototype-notice"><strong>Protótipo:</strong> este painel é uma demonstração. O perfil e os registros ficam apenas neste navegador e neste dispositivo. Ainda não há conta, sincronização ou inteligência artificial conectada. Não use este protótipo para guardar informações médicas ou sensíveis.</p>
     <div class="back-row"><a href="index.html">← Voltar à página inicial</a><button type="button" id="reset-day" class="text-btn">Reiniciar demonstração</button></div>
   </main>
   <footer><a class="brand" href="index.html"><span class="brand-mark">v.</span> vida<span>inteligente</span></a><p>Informação e apoio para hábitos saudáveis. Não substitui orientação de profissionais de saúde.</p><small>© 2026 Vida Inteligente. Projeto em desenvolvimento.</small></footer>
-  <script src="dashboard.js?v=20261228-2"></script>
+  <script src="dashboard.js?v=20261228-3"></script>
 </body>
 </html>
