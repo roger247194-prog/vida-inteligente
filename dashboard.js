@@ -106,8 +106,32 @@
       $('#note-status').textContent = 'Registros de hoje reiniciados.';
     }
   });
+
+  const workoutPlans = {
+    home: { title: 'Circuito iniciante em casa · cerca de 15 minutos', items: ['Aquecimento leve: 3 minutos marchando no lugar.', 'Sentar e levantar de uma cadeira: 2 séries confortáveis.', 'Flexão na parede: 2 séries confortáveis.', 'Marcha parada: 2 minutos em ritmo leve.', 'Finalize com respiração tranquila e alongamento suave.'] },
+    gym: { title: 'Sessão geral para iniciantes · cerca de 25 minutos', items: ['Aquecimento em bicicleta ou esteira: 5 minutos leves.', 'Leg press leve: 2 séries controladas.', 'Remada sentada: 2 séries controladas.', 'Supino em máquina: 2 séries controladas.', 'Finalize com caminhada leve e mobilidade. Peça orientação sobre os aparelhos.'] },
+    gentle: { title: 'Movimento leve · cerca de 10 minutos', items: ['Respiração tranquila por 1 minuto.', 'Mobilidade suave de ombros e braços.', 'Caminhada confortável em local plano, se for seguro.', 'Movimentos leves de tornozelos e quadris, sem forçar.', 'Encerre com uma pausa e observe como se sente.'] }
+  };
+  const mealSets = [
+    [['Café da manhã','Aveia com banana e iogurte natural.'],['Almoço','Arroz, feijão, legumes e uma fonte de proteína como ovos ou frango.'],['Lanche','Uma fruta e um punhado de castanhas, se gostar.'],['Jantar','Omelete com legumes e uma porção de carboidrato, como batata ou pão.']],
+    [['Café da manhã','Pão integral com ovo e uma fruta.'],['Almoço','Prato colorido com arroz, feijão, salada e peixe ou outra proteína.'],['Lanche','Iogurte natural com fruta.'],['Jantar','Sopa de legumes com lentilha ou frango e pão.']],
+    [['Café da manhã','Vitamina de fruta com leite ou bebida que você costuma consumir, acompanhada de aveia.'],['Almoço','Macarrão com molho de tomate, legumes e carne moída ou lentilha.'],['Lanche','Pão com queijo e tomate.'],['Jantar','Arroz, feijão, vegetais refogados e ovos.']]
+  ];
+  let mealSetIndex = 0;
+  const renderWorkout = () => {
+    const plan = workoutPlans[$('#workout-type').value];
+    $('#workout-plan').innerHTML = '<h3>' + plan.title + '</h3><ol>' + plan.items.map(item => '<li>' + item + '</li>').join('') + '</ol>';
+  };
+  const renderMeals = () => {
+    $('#meal-ideas').innerHTML = mealSets[mealSetIndex].map(([label, idea]) => '<div class="meal-idea"><strong>' + label + '</strong><span>' + idea + '</span></div>').join('');
+  };
+  $('#workout-type').addEventListener('change', renderWorkout);
+  $('#refresh-meals').addEventListener('click', () => { mealSetIndex = (mealSetIndex + 1) % mealSets.length; renderMeals(); });
+
   const now = new Date();
   $('#today-label').textContent = new Intl.DateTimeFormat('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).format(now);
   trimHistory();
   render();
+  renderWorkout();
+  renderMeals();
 })();
