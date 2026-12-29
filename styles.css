@@ -4,3 +4,36 @@
 @media(max-width:760px){.topbar{height:70px;gap:18px;padding:0 20px}.nav-link{display:none}.hero{grid-template-columns:1fr;padding:48px 22px 55px;gap:38px}.hero h1{letter-spacing:-2.5px}.hero-art{min-height:390px}.features{padding:65px 22px}.feature-grid{grid-template-columns:1fr}.start{margin:45px 18px;padding:30px 25px;display:block}.start .primary-btn{margin-top:20px}}
 /* Primeira experiência de cadastro — protótipo */
 button{font:inherit;cursor:pointer}.onboarding{padding:65px 20px;background:#f0f4ec}.hidden{display:none!important}.onboarding-shell{position:relative;max-width:650px;margin:auto;padding:42px;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 18px 50px #294b3810}.close-onboarding{position:absolute;right:22px;top:15px;border:0;background:transparent;color:var(--muted);font-size:28px}.step-label{font-size:9px;letter-spacing:1.7px;font-weight:700;color:var(--green)}.step-track{height:4px;background:#edf1eb;border-radius:5px;margin:15px 0 30px}.step-track span{display:block;width:50%;height:100%;background:#88a879;border-radius:5px}.onboarding h2{font:800 clamp(26px,4vw,36px)/1.2 Manrope;letter-spacing:-1.2px;margin:0 35px 12px 0}.form-intro{font-size:13px;line-height:1.7;color:var(--muted);margin-bottom:27px}fieldset{border:0;padding:0;margin:25px 0}legend{font:700 15px Manrope;margin-bottom:13px}.choice{display:flex;align-items:center;gap:12px;padding:13px 14px;margin:8px 0;border:1px solid var(--line);border-radius:12px;font-size:13px;cursor:pointer;transition:.15s}.choice:has(input:checked){border-color:#7c9c7d;background:#f2f6ee}.choice input{accent-color:var(--green);width:16px;height:16px}.form-submit{border:0;margin-top:4px}.form-error{color:#a13e36;font-size:12px;min-height:16px}.privacy-note{font-size:10px;line-height:1.6;color:#8a958d;margin:20px 0 0}.completion{text-align:center;padding:35px 5px 10px}.completion h2{margin:16px 0}.completion p{color:var(--muted);font-size:13px;line-height:1.7}.completion-mark{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 20px;background:#edf4e8;color:var(--green);border-radius:50%;font-size:25px}@media(max-width:600px){.onboarding-shell{padding:30px 22px}.onboarding{padding:40px 15px}}
+
+
+/* VIDA INTELIGENTE — identidade visual futurista / IA */
+:root{--ink:#eef2ff;--muted:#a1acc8;--green:#8b7cff;--lime:#182044;--paper:#080b18;--white:#11182b;--line:#263253}
+html{background:#080b18}body{background:radial-gradient(ellipse at 75% 0%,#1a1740 0%,transparent 38%),#080b18;color:#eef2ff}
+.topbar{color:#eef2ff}.brand>span:last-child{color:#65e4f4}.brand-mark{background:linear-gradient(135deg,#7865ff,#27d9ee);box-shadow:0 0 24px #6e5bff66;color:#080b18}
+.nav-link{color:#a1acc8}.nav-cta{border-color:#38466f;color:#dce5ff;background:#11182b}
+.eyebrow,.panel-tag,.step-label{color:#6ee7f5}
+.hero{position:relative}.hero:before{content:"";position:absolute;inset:12% 0 auto 8%;height:360px;pointer-events:none;background:radial-gradient(ellipse,#4130a833,transparent 68%);filter:blur(20px)}
+.hero h1 em{background:linear-gradient(90deg,#8b7cff,#48dff1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy>p,.section-heading p,.start p{color:#a1acc8}
+.primary-btn{background:linear-gradient(110deg,#705cff,#3a9bff 58%,#35d8e7);color:#fff;box-shadow:0 8px 30px #5e51ff55;border:1px solid #9c91ff55}
+.primary-btn:hover{background:linear-gradient(110deg,#806eff,#45aaff 58%,#4be8ef)}
+.trust-note{color:#a1acc8}.dot{background:#51e4ed;box-shadow:0 0 12px #51e4ed}
+.hero-art{background:radial-gradient(circle at 50% 42%,#28245b 0%,#121a36 52%,#0d1328 100%);border:1px solid #35416d;box-shadow:inset 0 0 70px #6959ff22,0 0 55px #4337b522}
+.sun{background:radial-gradient(circle,#4b42a9 0%,#25245c 48%,#171d3d 72%);box-shadow:0 0 80px #7061ff66}
+.plant{color:#58d9e9}.progress-card,.float-card{background:#151d34;border:1px solid #344268;color:#eef2ff;box-shadow:0 18px 55px #02040d88}
+.card-kicker,.habit small,.progress-caption,.float-card small{color:#9ba9ca}.progress-head span{background:#202b49;color:#9debf2}
+.water{background:#15364d;color:#55d8ef}.walk{background:#25245a;color:#a69aff}.rest{background:#3b2b50;color:#e0a4ef}.check{color:#58e3d4}
+.progress-line{background:#293454}.progress-line span{background:linear-gradient(90deg,#826aff,#43d9ee)}
+.mini-icon,.heart{background:#20264b;color:#76e8f3}
+.features{background:#0c1224;border-top:1px solid #202b49;border-bottom:1px solid #202b49}
+.section-heading h2,.start h2{color:#f2f4ff}.feature-grid article{background:linear-gradient(145deg,#141d35,#0f172b);border-color:#2a385d;box-shadow:0 12px 35px #02040b55}
+.feature-icon{background:#20264b;color:#71e5f2}.feature-grid p{color:#a1acc8}
+.start{background:radial-gradient(circle at 90% 10%,#383078 0%,transparent 42%),linear-gradient(120deg,#171d3b,#101a32);border:1px solid #36416a;box-shadow:0 18px 55px #02040b66}
+footer{border-color:#202b49;background:#080b18}footer p,footer small{color:#8e9bbb}
+.onboarding{background:radial-gradient(ellipse at 50% 0%,#28245b 0%,transparent 65%),#0b1020}
+.onboarding-shell{background:#121a30;border-color:#303d63;box-shadow:0 20px 70px #02040b99}
+.close-onboarding{color:#a1acc8}.step-track{background:#273454}.step-track span{background:linear-gradient(90deg,#826aff,#43d9ee)}
+.onboarding h2{color:#f2f4ff}.form-intro,.privacy-note{color:#a1acc8}
+.choice{border-color:#2d3b60;background:#151f38;color:#dce5ff}.choice:has(input:checked){border-color:#55dce9;background:#172b45}.choice input{accent-color:#65ddec}
+.completion-mark{background:#173b4b;color:#66e5ed}.completion p{color:#a1acc8}
+@media(max-width:760px){.hero-art{box-shadow:inset 0 0 55px #6959ff22,0 0 35px #4337b522}}
