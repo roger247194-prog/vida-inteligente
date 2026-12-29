@@ -36,6 +36,21 @@
         </select>
         <p id="profile-feedback" class="profile-feedback" aria-live="polite">Seu perfil fica salvo apenas neste navegador.</p>
       </article>
+      <article class="dash-card training-card">
+        <div class="card-heading"><div><span class="eyebrow">MOVIMENTO INTELIGENTE</span><h2>Treino para hoje</h2></div><span class="soft-icon">↗</span></div>
+        <p class="muted">Escolha uma opção adequada ao seu nível e ao espaço disponível.</p>
+        <label class="profile-label" for="workout-type">Onde prefere se exercitar?</label>
+        <select id="workout-type" class="profile-input"><option value="home">Em casa, sem equipamentos</option><option value="gym">Na academia</option><option value="gentle">Leve e de baixo impacto</option></select>
+        <div id="workout-plan" class="plan-content" aria-live="polite"></div>
+        <p class="plan-disclaimer">Comece no seu ritmo. Interrompa se sentir dor, tontura ou falta de ar fora do habitual. Se tiver limitações ou condições de saúde, procure orientação profissional antes de iniciar.</p>
+      </article>
+      <article class="dash-card meals-card">
+        <div class="card-heading"><div><span class="eyebrow">ALIMENTAÇÃO EQUILIBRADA</span><h2>Ideias para suas refeições</h2></div><span class="soft-icon">⌁</span></div>
+        <p class="muted">Sugestões simples e flexíveis. Adapte aos seus gostos, cultura, orçamento e necessidades.</p>
+        <div id="meal-ideas" class="meal-ideas" aria-live="polite"></div>
+        <button type="button" class="water-btn meal-refresh" id="refresh-meals">Ver outras ideias</button>
+        <p class="plan-disclaimer">Isto não é uma dieta individualizada nem define porções ou calorias. Alergias, condições clínicas e necessidades específicas exigem orientação de nutricionista ou profissional de saúde.</p>
+      </article>
       <article class="dash-card progress-overview">
         <div class="card-heading"><div><span class="eyebrow">VISÃO DO DIA</span><h2>Seu progresso</h2></div><span class="soft-icon">✦</span></div>
         <div class="progress-number"><strong id="progress-count">0</strong><span>de 3 hábitos concluídos</span></div>
