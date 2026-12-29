@@ -101,7 +101,7 @@
     $('#note-length').textContent = state.note.length + '/240';
   });
   $('#reset-day').addEventListener('click', () => {
-    if (confirm('Quer limpar os registros de hoje nesta demonstração?')) {
+    if (confirm('Quer limpar os registros de hoje deste dispositivo?')) {
       state = blank(); save(); render();
       $('#note-status').textContent = 'Registros de hoje reiniciados.';
     }
