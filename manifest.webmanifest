@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Vida Inteligente",
+  "short_name": "Vida",
+  "description": "Acompanhe hábitos saudáveis no seu ritmo.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
