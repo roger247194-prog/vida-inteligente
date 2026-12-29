@@ -1,7 +1,7 @@
 # Sprint 05 — Gerador inicial de plano pessoal
 
 ## Entrega
-Nova página `planner.html` com formulário local e geração de um rascunho semanal de movimento e ideias de refeições. O usuário escolhe objetivo geral, experiência, local de treino, dias, duração e preferência alimentar.
+Nova página planner.html com formulário local e geração de um rascunho semanal de movimento e ideias de refeições. A pessoa escolhe objetivo geral, experiência, local de treino, dias, duração e preferência alimentar.
 
 ## Comportamento
 - Gera uma programação de sessões a partir de uma biblioteca demonstrativa por local.
@@ -9,6 +9,7 @@ Nova página `planner.html` com formulário local e geração de um rascunho sem
 - Permite imprimir/salvar em PDF pelo navegador.
 - Não exige cadastro e não envia respostas a servidor.
 - Não coleta peso, altura, diagnósticos ou medicamentos.
+- As escolhas do formulário não precisam ser enviadas para armazenamento externo.
 
 ## Segurança e limites
 - Conteúdo educativo genérico, sem cálculo de calorias, metas de peso ou prescrição individual.
@@ -19,5 +20,5 @@ Nova página `planner.html` com formulário local e geração de um rascunho sem
 ## Próxima evolução
 - Biblioteca de exercícios revisada por profissional de educação física, com progressões e demonstrações.
 - Cardápios e substituições revisados por nutricionista, incluindo controle explícito de alergênicos antes de qualquer recomendação.
-- Persistência local opcional e posterior backend seguro/consentimento.
-- IA somente por servidor seguro, com avaliação de segurança e transparência.
+- Melhorias de acessibilidade e experiência mobile.
+- Opcional: exportação local do plano ou impressão em PDF, sem conta ou servidor.
