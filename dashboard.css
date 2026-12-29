@@ -32,3 +32,12 @@
 .week-day small{font-size:9px;color:#8e9bbb}
 .week-legend{display:flex;align-items:center;gap:7px;margin-top:13px;color:#8e9bbb;font-size:10px}
 .week-legend i{display:inline-block;width:8px;height:8px;border-radius:3px;background:#43d9ee}
+
+/* Sprint 03 — perfil básico salvo localmente */
+.profile-label{display:block;margin:15px 0 7px;color:#c3cce4;font-size:11px;font-weight:600}
+.profile-label span{color:#8796b8;font-weight:400}
+.profile-input{display:block;width:100%;min-height:42px;padding:10px 12px;border:1px solid #2b395e;border-radius:11px;background:#0d1529;color:#eef2ff;font:12px 'DM Sans',sans-serif;outline:none}
+.profile-input:focus{border-color:#55dce9;box-shadow:0 0 0 3px #55dce91a}
+.profile-input option{background:#10182c;color:#eef2ff}
+.profile-feedback{min-height:16px;margin:12px 0 0;color:#72e5ef;font-size:10px}
+.profile-card>p.muted{margin:12px 0}
